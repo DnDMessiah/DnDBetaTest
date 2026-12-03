@@ -2844,13 +2844,14 @@
 					"type": "list",
 					"items": [
 						"Your Crimson Blade is active for the duration of the transformation.",
+						"You gain a Fly Speed equal to twice your Speed, and you can hover.",
+						"If any damage reduces you to 0 Hit Points and doesn't kill you, make a Death Saving Throw. On a success, you instead regain 1 Hit Point.",
 						"When you damage an eligible creature with your Crimson Blade, you gain Blood Points equal to the Hit Points it loses from that damage, instead of half that amount.",
-						"You gain a Fly Speed equal to your Speed, and you can hover.",
-						"When you damage a creature with your Crimson Blade and deal Sneak Attack damage, it begins bleeding if it isn't already bleeding.",
-						"At the end of each of its turns, a bleeding creature's Hit Point maximum is reduced by an amount equal to 10 percent of its current Hit Point maximum, rounded down (minimum reduction of 1 Hit Point). This reduction lasts until the creature finishes a Long Rest.",
-						"This bleeding effect doesn't stack with itself. Applying it again to a creature that is already bleeding doesn't increase the Hit Point maximum reduction.",
-						"A bleeding creature can staunch the wound, ending the bleeding, by regaining any Hit Points or by using its action to succeed on a Wisdom (Medicine) check with a DC equal to 8 plus your Proficiency Bonus and Dexterity modifier. Another creature within 5 feet of it can use its action to make this check instead.",
-						"After you use a Bonus Action to expend Blood Points to restore Hit Points to yourself or another creature, you gain the Invisible condition until the start of your next turn."
+						"When you score a Critical Hit against an eligible creature with your Crimson Blade, it begins bleeding for 3 rounds if it isn't already bleeding.",
+						"At the end of each of its turns, a bleeding creature's Hit Point maximum is reduced by an amount equal to 10 percent of its current Hit Point maximum, rounded down (minimum reduction equal to your ability score used to make the attack). This reduction lasts until the creature finishes a Long Rest.",
+						"This bleeding effect stacks with itself, and each application resets its duration to 3 rounds.",
+						"A bleeding creature can staunch the wound, ending the bleeding, by using its action to succeed on a Wisdom (Medicine) check with a DC equal to 8 plus your Proficiency Bonus and the ability modifier used to make the attack. Another creature within 5 feet of it can use its action to make this check instead.",
+						"After you expend Blood Points to restore Hit Points to yourself, you gain the Invisible condition until the start of your next turn."
 					]
 				}
 			]
