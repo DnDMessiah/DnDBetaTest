@@ -2817,20 +2817,6 @@
 				"Crimson Curse|Rogue|PHB|Bloodmoon Reaper|LifeBetweenSinAndGrace|13",
 				"Bloodmoon Ascension|Rogue|PHB|Bloodmoon Reaper|LifeBetweenSinAndGrace|17"
 			]
-		},
-		{
-			"name": "The Seven Trumpets",
-			"shortName": "The Seven Trumpets",
-			"source": "LifeBetweenSinAndGrace",
-			"className": "Sorcerer",
-			"classSource": "PHB",
-			"subclassFeatures": [
-				"The Seven Trumpets|Sorcerer|PHB|The Seven Trumpets|LifeBetweenSinAndGrace|3",
-				"The First Revelation|Sorcerer|PHB|The Seven Trumpets|LifeBetweenSinAndGrace|3",
-				"Resonance of Heaven|Sorcerer|PHB|The Seven Trumpets|LifeBetweenSinAndGrace|6",
-				"Divine Amplification|Sorcerer|PHB|The Seven Trumpets|LifeBetweenSinAndGrace|14",
-				"Divine Overload|Sorcerer|PHB|The Seven Trumpets|LifeBetweenSinAndGrace|18"
-			]
 		}
 	],
 	"subclassFeature": [
@@ -2956,109 +2942,6 @@
 						"This bleeding effect stacks with itself, and each application resets its duration to 3 rounds.",
 						"A bleeding creature can staunch the wound, ending the bleeding, by using its action to succeed on a Wisdom (Medicine) check with a DC equal to 8 plus your Proficiency Bonus and the ability modifier used to make the attack. Another creature within 5 feet of it can use its action to make this check instead.",
 						"After you expend Blood Points to restore Hit Points to yourself, you gain the Invisible condition until the start of your next turn."
-					]
-				}
-			]
-		},
-		{
-			"name": "The Seven Trumpets",
-			"source": "LifeBetweenSinAndGrace",
-			"className": "Sorcerer",
-			"classSource": "PHB",
-			"subclassShortName": "The Seven Trumpets",
-			"subclassSource": "LifeBetweenSinAndGrace",
-			"level": 3,
-			"header": 1,
-			"entries": [
-				"You are a divine vessel containing the powers of the seven angels. Their voices and authority dwell within your soul, waiting to be unleashed upon the world. When you wield your greatest magic, the Seven Trumpets awaken, heralding revelations that cannot be silenced."
-			]
-		},
-		{
-			"name": "The First Revelation",
-			"source": "LifeBetweenSinAndGrace",
-			"className": "Sorcerer",
-			"classSource": "PHB",
-			"subclassShortName": "The Seven Trumpets",
-			"subclassSource": "LifeBetweenSinAndGrace",
-			"level": 3,
-			"header": 1,
-			"entries": [
-				"When you expend a Spell Slot of the highest level you can cast for the first time after finishing a Long Rest, the power of the Seven Trumpets awakens within you. The first trumpet sounds immediately, beginning a chain of divine revelations that continues until every trumpet in the sequence has sounded.",
-				{
-					"name": "Trumpet Sequence",
-					"type": "entries",
-					"entries": [
-						"When the Seven Trumpets awaken, roll 1d8 on the Seven Trumpets table to determine which trumpet sounds.",
-						"On a roll of 1–7, the corresponding trumpet is added to the sequence.",
-						"On a roll of 8, you gain two additional Trumpet Dice. Roll each Trumpet Die separately on the Seven Trumpets table to determine an additional trumpet. Whenever a Trumpet Die rolls an 8, you gain two additional Trumpet Dice. This process repeats until no additional 8s are rolled.",
-						"A trumpet can appear multiple times in the same sequence, and each occurrence resolves independently."
-					]
-				},
-				{
-					"type": "table",
-					"caption": "Seven Trumpets",
-					"colLabels": [
-						"d8",
-						"Trumpet",
-						"Revelation"
-					],
-					"rows": [
-						[
-							"1",
-							"First Trumpet: Hail of Judgment",
-							"A rain of supernatural hail and fire descends upon the battlefield."
-						],
-						[
-							"2",
-							"Second Trumpet: Burning Mountain",
-							"A burning mountain crashes down upon the battlefield, unleashing destructive force and pushing creatures away."
-						],
-						[
-							"3",
-							"Third Trumpet: Wormwood",
-							"A poisonous star descends upon a creature, dealing Poison damage and preventing it from regaining Hit Points."
-						],
-						[
-							"4",
-							"Fourth Trumpet: Celestial Eclipse",
-							"A supernatural eclipse consumes the light, dealing Necrotic damage and inflicting the Blinded condition."
-						],
-						[
-							"5",
-							"Fifth Trumpet: Abyssal Locusts",
-							"A swarm of locusts from the Abyss descends upon creatures, dealing Psychic damage and potentially causing the Frightened condition."
-						],
-						[
-							"6",
-							"Sixth Trumpet: Euphrates Judgment",
-							"The armies of judgment descend upon multiple creatures, striking them with Radiant damage."
-						],
-						[
-							"7",
-							"Seventh Trumpet: Kingdom Come",
-							"The arrival of the heavenly kingdom restores vitality and grants Temporary Hit Points."
-						],
-						[
-							"8",
-							"Divine Expansion",
-							"Gain two additional Trumpet Dice. This result does not produce a trumpet."
-						]
-					]
-				},
-				{
-					"name": "Trumpet Timing",
-					"type": "entries",
-					"entries": [
-						"The first trumpet in the sequence sounds immediately when this feature activates. Each subsequent trumpet sounds at the start of the next creature's turn in Initiative order, including both allies and enemies.",
-						"Once a trumpet has been determined, it cannot be canceled or prevented from sounding, even if you become Incapacitated, Unconscious, or die."
-					]
-				},
-				{
-					"name": "Trumpet Power",
-					"type": "entries",
-					"entries": [
-						"Your Trumpet save DC equals your Sorcerer spell save DC.",
-						"Whenever a trumpet calls for damage, healing, or Temporary Hit Points, its power is determined by your Charisma modifier and Proficiency Bonus, as specified in the trumpet's description."
 					]
 				}
 			]
