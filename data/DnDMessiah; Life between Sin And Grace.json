@@ -2483,6 +2483,68 @@
 			"miscTags": [
 				"SMN"
 			]
+		},
+		{
+			"name": "Cauterize Wounds",
+			"source": "LifeBetweenSinAndGrace",
+			"level": 1,
+			"school": "V",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"You touch a creature and cauterize its wounds with magical fire. The target regains Hit Points equal to 2d10 plus your spellcasting ability modifier.",
+				"Once this spell restores Hit Points to a creature, that creature can't regain Hit Points from any other source until the end of your next turn. This restriction doesn't prevent this spell from restoring Hit Points to that creature again."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "Using a Higher-Level Spell Slot",
+					"entries": [
+						"The healing increases by 2d10 for each spell slot level above 1."
+					]
+				}
+			],
+			"miscTags": [
+				"HL"
+			],
+			"areaTags": [
+				"ST"
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Warlock",
+						"source": "XPHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					}
+				]
+			}
 		}
 	],
 	"race": [
