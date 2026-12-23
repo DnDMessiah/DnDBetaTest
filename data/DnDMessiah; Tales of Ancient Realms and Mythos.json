@@ -5689,7 +5689,7 @@
 		},
 		{
 			"name": "Aura Core",
-			"shortName": "Aura",
+			"shortName": "Aura Core",
 			"source": "TalesOfAncientRealmsAndMythos",
 			"className": "Fighter",
 			"classSource": "PHB",
@@ -5698,8 +5698,10 @@
 				"Aura Ring|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|3",
 				"Aura Awakening|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|3",
 				"Aura Blade|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|7",
+				"Aura Perception|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|7",
 				"Aura Mantle|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|10",
 				"Aura Pressure|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|15",
+				"Aura Edge|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|15",
 				"Aura Master|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|17"
 			]
 		}
@@ -5727,7 +5729,7 @@
 			"subclassSource": "TalesOfAncientRealmsAndMythos",
 			"level": 3,
 			"entries": [
-				"Your Aura Ring represents the growth and development of your Aura. As you gain character levels, your Aura Ring evolves, increasing your Aura Ring count according to the following progression:",
+				"Your Aura Ring represents the growth and development of your Aura. As you gain character levels, your Aura Ring evolves, increasing your Aura Ring you have according to the following progression:",
 				{
 					"type": "table",
 					"caption": "Aura Ring Progression",
@@ -5793,11 +5795,11 @@
 						{
 							"type": "list",
 							"items": [
-								"You gain a bonus to AC equal to your Aura Ring count.",
-								"You gain a bonus to attack rolls equal to your Aura Ring count.",
-								"You gain a bonus to damage rolls equal to your Aura Ring count.",
-								"You gain a bonus to saving throws equal to your Aura Ring count.",
-								"You gain a bonus to Initiative rolls equal to your Aura Ring count.",
+								"You gain a bonus to AC equal to your Aura Ring you have.",
+								"You gain a bonus to attack rolls equal to your Aura Ring you have.",
+								"You gain a bonus to damage rolls equal to your Aura Ring you have.",
+								"You gain a bonus to saving throws equal to your Aura Ring you have.",
+								"You gain a bonus to Initiative rolls equal to your Aura Ring you have.",
 								"Your Speed increases by 10 feet for each Aura Ring you have.",
 								"At the start of each of your turns, you regain Hit Points equal to your Proficiency Bonus multiplied by your Aura Ring count."
 							]
@@ -5822,10 +5824,84 @@
 				{
 					"type": "list",
 					"items": [
-						"You gain a bonus to attack rolls made with the weapon equal to your Proficiency Bonus.",
+						"You have Advantage on attack rolls.",
 						"Whenever you hit a creature with the weapon, the attack deals extra damage equal to 1d12 for each Aura Ring you have."
 					]
 				}
+			]
+		},
+		{
+			"name": "Aura Perception",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Fighter",
+			"classSource": "PHB",
+			"subclassShortName": "Aura Core",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 7,
+			"entries": [
+				"You have awakened your ability to perceive the Aura of living creatures, allowing you to sense their presence and discern their strength.",
+				{
+					"type": "list",
+					"items": [
+						"You can detect the presence of living creatures within 60 feet of yourself, even if they are Hidden or Invisible, provided they aren't behind Total Cover.",
+						"When you sense a creature's Aura, you can determine its Challenge Rating (CR) or character level, if it has one.",
+						"You gain a bonus to Wisdom (Perception) checks equal to your Aura Ring you have."
+					]
+				}
+			]
+		},
+		{
+			"name": "Aura Mantle",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Fighter",
+			"classSource": "PHB",
+			"subclassShortName": "Aura Core",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 10,
+			"entries": [
+				"You have mastered the art of enveloping your entire body in Aura, allowing you to reinforce your physical form and conceal your presence. While Aura Unleash is active, you gain the following benefits:",
+				{
+					"type": "list",
+					"items": [
+						"You can make one additional attack whenever you take the {@action Attack|XPHB} action on your turn.",
+						"Your Strength, Dexterity, Constitution, and Charisma scores each increase by an amount equal to your Aura Ring count. This increase can exceed the normal maximum of 20, with no maximum.",
+						"You have Advantage on Strength, Dexterity, Constitution, and Charisma saving throws.",
+						"You can suppress your Aura, preventing creatures from sensing your presence through Aura-based detection. You are Invisible to Aura Perception and similar abilities that detect or perceive Aura.",
+						"Whenever you take damage, reduce the damage by an amount equal to your Proficiency Bonus plus your Aura Ring count. Apply this reduction after calculating Resistance and any other damage reductions."
+					]
+				}
+			]
+		},
+		{
+			"name": "Aura Pressure",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Fighter",
+			"classSource": "PHB",
+			"subclassShortName": "Aura Core",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 15,
+			"entries": [	
+				"Your Aura exerts an overwhelming pressure on nearby enemies. While Aura Unleash is active, any enemy that starts its turn within 5 feet for each Aura Ring you have must succeed on a Wisdom saving throw (DC = 8 + your Proficiency Bonus + your Charisma modifier + your Aura Ring count) or have Disadvantage on attack rolls until the end of that turn."
+			]
+		},
+		{
+			"name": "Aura Edge",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Fighter",
+			"classSource": "PHB",
+			"subclassShortName": "Aura Core",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 15,
+			"entries": [
+				"You can release your Aura as a devastating wave of cutting energy, shaping it into one of the following forms:",
+				{
+					"type": "list",
+					"items": [
+						"Line. A line that is 5 feet wide and 10 feet long for each Aura Ring you have.",
+						"Cone. A cone whose size is 5 feet for each Aura Ring you have."
+					]
+				},
+				"Each enemy in the area whose AC is lower than your attack roll takes damage."
 			]
 		},
 		{
