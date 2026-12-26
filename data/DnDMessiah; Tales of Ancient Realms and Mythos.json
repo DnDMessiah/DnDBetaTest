@@ -13,6 +13,12 @@
 				"version": "2.1.0"
 			}
 		],
+		"featCategories": {
+			"Sin": "Sin",
+			"Grace": "Grace",
+			"R": "Rune",
+			"BR": "Bind-Rune"
+		},
 		"edition": "one",
 		"dateAdded": 1785469385,
 		"dateLastModified": 1797838501,
@@ -22,7 +28,7 @@
 		{
 			"name": "Sin of Pride",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Sin",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -157,7 +163,7 @@
 		{
 			"name": "Sin of Greed",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Sin",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -281,7 +287,7 @@
 		{
 			"name": "Sin of Lust",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Sin",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -423,7 +429,7 @@
 		{
 			"name": "Sin of Sloth",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Sin",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -559,7 +565,7 @@
 		{
 			"name": "Sin of Envy",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Sin",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -707,7 +713,7 @@
 		{
 			"name": "Sin of Gluttony",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Sin",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -848,7 +854,7 @@
 		{
 			"name": "Sin of Wrath",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Sin",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -1026,7 +1032,7 @@
 		{
 			"name": "Grace of Humility",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Grace",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -1145,7 +1151,7 @@
 		{
 			"name": "Grace of Charity",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Grace",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -1265,7 +1271,7 @@
 		{
 			"name": "Grace of Chastity",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Grace",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -1390,7 +1396,7 @@
 		{
 			"name": "Grace of Patience",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Grace",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -1507,7 +1513,7 @@
 		{
 			"name": "Grace of Diligence",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Grace",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -1629,7 +1635,7 @@
 		{
 			"name": "Grace of Temperance",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Grace",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -1745,7 +1751,7 @@
 		{
 			"name": "Grace of Gratitude",
 			"source": "TalesOfAncientRealmsAndMythos",
-			"category": "O",
+			"category": "Grace",
 			"prerequisite": [
 				{
 					"other": "You can't have another Sin or Grace Feat"
@@ -2450,7 +2456,6 @@
 			],
 			"entries": [
 				"Once marked, there is no escape. The Apex Predator never misses, never relents, and never stops hunting until its prey falls.",
-				"Your {@spell Hunter's Mark|XPHB} gains the following benefits:",
 				{
 					"type": "entries",
 					"name": "Apex Predator's Hunt.",
@@ -2485,7 +2490,6 @@
 			"entries": [
 				"Whenever you make an attack against a creature, the attack also targets every other creature marked by {@spell Hunter's Mark|XPHB} within the attack's range.",
 				"After you cast {@spell Hunter's Mark|XPHB} or move the mark to a new creature, you can make one attack against that creature.",
-				"Your {@spell Hunter's Mark|XPHB} gains the following benefits:",
 				{
 					"type": "entries",
 					"name": "Predator's Reach.",
@@ -2507,15 +2511,16 @@
 				}
 			],
 			"entries": [
-				"You have learned the ancient art of Runic Inscription, allowing you to inscribe mystical runes upon your body to enhance your physical abilities and combat prowess.",
-				"You know all 24 Elder Futhark runes and can inscribe them upon your body.",
-				"You can have a number of runes inscribed on your body equal to your Proficiency Bonus. Each rune occupies 1 capacity, and you can't inscribe more than one copy of the same rune at a time.",
-				"Whenever you finish a Long Rest, you can replace any number of runes currently inscribed on your body with different runes of your choice. You must have a number of inscribed runes no greater than your Runic Capacity."
+				"You have learned the ancient art of Runic Inscription, allowing you to inscribe mystical {@filter Runes|feats|category=R} upon your body to enhance your physical abilities and combat prowess.",
+				"You know all 24 Elder Futhark {@filter Runes|feats|category=R} and can inscribe them upon your body.",
+				"You can have a number of {@filter Runes|feats|category=R} inscribed on your body equal to your Proficiency Bonus. Each rune occupies 1 capacity, and you can't inscribe more than one copy of the same rune at a time.",
+				"Whenever you finish a Long Rest, you can replace any number of {@filter Runes|feats|category=R} currently inscribed on your body with different {@filter Runes|feats|category=R} of your choice. You must have a number of inscribed runes no greater than your Runic Capacity."
 			]
 		},
 		{
 			"name": "Uruz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -2556,6 +2561,7 @@
 		{
 			"name": "Ehwaz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -2596,6 +2602,7 @@
 		{
 			"name": "Laguz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -2636,6 +2643,7 @@
 		{
 			"name": "Ansuz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -2676,6 +2684,7 @@
 		{
 			"name": "Mannaz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -2716,6 +2725,7 @@
 		{
 			"name": "Gebo Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -2756,6 +2766,7 @@
 		{
 			"name": "Thurisaz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -2796,6 +2807,7 @@
 		{
 			"name": "Sowilo Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -2837,6 +2849,7 @@
 		{
 			"name": "Tiwaz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -2877,6 +2890,7 @@
 		{
 			"name": "Raidho Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -2917,6 +2931,7 @@
 		{
 			"name": "Algiz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -2957,6 +2972,7 @@
 		{
 			"name": "Nauthiz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -2997,6 +3013,7 @@
 		{
 			"name": "Eihwaz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -3044,6 +3061,7 @@
 		{
 			"name": "Wunjo Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -3085,6 +3103,7 @@
 		{
 			"name": "Fehu Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -3126,6 +3145,7 @@
 		{
 			"name": "Kenaz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -3166,6 +3186,7 @@
 		{
 			"name": "Hagalaz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -3206,6 +3227,7 @@
 		{
 			"name": "Isa Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -3246,6 +3268,7 @@
 		{
 			"name": "Jera Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -3287,6 +3310,7 @@
 		{
 			"name": "Berkano Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -3327,6 +3351,7 @@
 		{
 			"name": "Perthro Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -3368,6 +3393,7 @@
 		{
 			"name": "Ingwaz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -3408,6 +3434,7 @@
 		{
 			"name": "Dagaz Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -3449,6 +3476,7 @@
 		{
 			"name": "Othala Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "R",
 			"prerequisite": [
 				{
 					"feature": [
@@ -3499,18 +3527,19 @@
 				}
 			],
 			"entries": [
-				"You have learned the secret art of combining the power of ancient runes, allowing you to create extraordinary effects by fusing two different runes together.",
-				"As a Bonus Action, you can combine two or more different runes currently inscribed on your body to produce a unique Bind-Rune effect. Each combination of runes produces a specific effect.",
-				"You can use Bind-Rune a number of times equal to your Proficiency Bonus. You regain all expended uses when you finish a Short or Long Rest.",
-				"All runes required for a Bind-Rune combination must remain inscribed on your body when you activate it.",
-				"If you have the Othala Rune inscribed, you can transfer a Bind-Rune effect to another creature you can see within 30 feet of you when activating it with a Bonus Action, allowing that creature to benefit from the fused effect instead of yourself. ",
+				"You have learned the secret art of combining the power of ancient {@filter Runes|feats|category=R}, allowing you to create extraordinary effects by fusing two or more different {@filter Runes|feats|category=R} together.",
+				"As a Bonus Action, you can combine two or more different {@filter Runes|feats|category=R} currently inscribed on your body to produce a unique {@filter Bind-Rune|feats|category=BR} effect. Each combination of {@filter Runes|feats|category=R} produces a specific effect.",
+				"You can use {@filter Bind-Rune|feats|category=BR} a number of times equal to your Proficiency Bonus. You regain all expended uses when you finish a Short or Long Rest.",
+				"All runes required for a {@filter Bind-Rune|feats|category=BR} combination must remain inscribed on your body when you activate it.",
+				"If you have the Othala Rune inscribed, you can transfer a {@filter Bind-Rune|feats|category=BR} effect to another creature you can see within 30 feet of you when activating it with a Bonus Action, allowing that creature to benefit from the fused effect instead of yourself. ",
 				"Alternatively, when one creature you can see within 30 feet of you starts its turn, you can use your Reaction to activate a Bind-Rune combination and transfer its effect to that creature.",
-				"In either case, the target also gains the benefits of all runes used in that Bind-Rune for 1 minute."
+				"In either case, the target also gains the benefits of all {@filter Runes|feats|category=R} used in that {@filter Bind-Rune|feats|category=BR} for 1 minute."
 			]
 		},
 		{
-			"name": "Runic Fusion: Speed",
+			"name": "Speed Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "BR",
 			"prerequisite": [
 				{
 					"feat": [
@@ -3525,8 +3554,9 @@
 			]
 		},
 		{
-			"name": "Runic Fusion: Power",
+			"name": "Power Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "BR",
 			"prerequisite": [
 				{
 					"feat": [
@@ -3541,8 +3571,9 @@
 			]
 		},
 		{
-			"name": "Runic Fusion: Life",
+			"name": "Life Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "BR",
 			"prerequisite": [
 				{
 					"feat": [
@@ -3560,8 +3591,9 @@
 			]
 		},
 		{
-			"name": "Runic Fusion: Endure",
+			"name": "Endure Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "BR",
 			"prerequisite": [
 				{
 					"feat": [
@@ -3576,8 +3608,9 @@
 			]
 		},
 		{
-			"name": "Runic Fusion: Fate",
+			"name": "Fate Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "BR",
 			"prerequisite": [
 				{
 					"feat": [
@@ -3592,8 +3625,9 @@
 			]
 		},
 		{
-			"name": "Runic Fusion: Revenge",
+			"name": "Revenge Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "BR",
 			"prerequisite": [
 				{
 					"feat": [
@@ -3608,8 +3642,9 @@
 			]
 		},
 		{
-			"name": "Runic Fusion: Bestow",
+			"name": "Bestow Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "BR",
 			"prerequisite": [
 				{
 					"feat": [
@@ -3624,8 +3659,9 @@
 			]
 		},
 		{
-			"name": "Runic Fusion: Focus",
+			"name": "Focus Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "BR",
 			"prerequisite": [
 				{
 					"feat": [
@@ -3640,8 +3676,9 @@
 			]
 		},
 		{
-			"name": "Runic Fusion: Doom",
+			"name": "Doom Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "BR",
 			"prerequisite": [
 				{
 					"feat": [
@@ -3656,8 +3693,9 @@
 			]
 		},
 		{
-			"name": "Runic Fusion: Ascendance",
+			"name": "Ascension Rune",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "BR",
 			"prerequisite": [
 				{
 					"feat": [
@@ -3672,8 +3710,9 @@
 			]
 		},
 		{
-			"name": "Runic Fusion: Rune King",
+			"name": "Rune King",
 			"source": "TalesOfAncientRealmsAndMythos",
+			"category": "BR",
 			"prerequisite": [
 				{
 					"feat": [
@@ -3944,9 +3983,9 @@
 				"PB"
 			],
 			"entries": [
-				"Your body becomes a vessel capable of containing more than one Sin or Grace Feat. You can choose one additional Sin or Grace Feat.",
+				"Your body becomes a vessel capable of containing more than one Sin or Grace feat. You can choose one additional {@filter Sin|feats|category=Sin} or {@filter Grace|feats|category=Grace} Feat.",
 				"When choosing a Sin or Grace Feat, you ignore the prerequisite \"You can't have another Sin or Grace Feat\".",
-				"However, carrying multiple sources of immense power places tremendous strain on your body. For each Sin or Grace Feat you possess beyond the first, your Constitution score is permanently reduced by 2."
+				"However, carrying multiple sources of immense power places tremendous strain on your body. For each {@filter Sin|feats|category=Sin} or {@filter Grace|feats|category=Grace} Feat you possess beyond the first, your Constitution score is permanently reduced by 2."
 			]
 		},
 		{
@@ -3973,7 +4012,7 @@
 				}
 			],
 			"entries": [
-				"You can choose one additional Sin or Grace Feat.",
+				"You can choose one additional {@filter Sin|feats|category=Sin} or {@filter Grace|feats|category=Grace} Feat.",
 				{
 					"type": "entries",
 					"entries": [
@@ -3981,7 +4020,7 @@
 							"type": "entries",
 							"name": "Repeatable",
 							"entries": [
-								"You can gain this invocation more than once. Each time you do so, choose a different Sin or Grace Feat."
+								"You can gain this invocation more than once. Each time you do so, choose a different {@filter Sin|feats|category=Sin} or {@filter Grace|feats|category=Grace} Feat."
 							]
 						}
 					]
@@ -4000,8 +4039,8 @@
 				}
 			],
 			"entries": [
-				"You no longer suffer the Constitution score reduction for gaining more than one Sin or Grace Feat.",
-				"Your Sin or Grace Feats function as though your character level were 2 levels higher when determining their effects."
+				"You no longer suffer the Constitution score reduction for gaining more than one {@filter Sin|feats|category=Sin} or {@filter Grace|feats|category=Grace} Feat.",
+				"Your {@filter Sin|feats|category=Sin} or {@filter Grace|feats|category=Grace} Feats function as though your character level were 2 levels higher when determining their effects."
 			]
 		},
 		{
@@ -4871,7 +4910,7 @@
 				{
 					"number": 1,
 					"unit": "reaction",
-					"condition": "which you take when your turn begins"
+					"condition": "At start your turn"
 				}
 			],
 			"range": {
@@ -4891,8 +4930,8 @@
 				}
 			],
 			"entries": [
-				"When your turn begins, you can take a Reaction to cast this spell, choosing one friendly creature you can see within range.",
-				"You forgo your entire turn and grant the chosen creature one additional turn immediately. This additional turn takes place in your position in the Initiative order.",
+				"At start your turn, you can take a Reaction to cast this spell, choosing one friendly creature you can see within 60 feet.",
+				"You end turn immediately and grant the chosen creature one additional turn immediately. This additional turn takes place in your position in the Initiative order.",
 				"During this additional turn, the target can move and take Actions and Bonus Actions as normal. This additional turn does not replace or consume the target's normal turn in the Initiative order."
 			],
 			"classes": {
@@ -4919,6 +4958,645 @@
 					},
 					{
 						"name": "Warlock",
+						"source": "XPHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Sacred Resonance",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"level": 1,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"You channel divine radiance into a willing creature you touch, empowering its magical attacks. For the duration, the next time the target deals damage with a spell of 3rd level or lower, including a Cantrip, it deals additional Radiant damage to each creature damaged by that spell. The additional Radiant damage equals half the damage dealt by the spell.",
+				{
+					"type": "entries",
+					"name": "Using a Higher-Level Spell Slot",
+					"entries": [
+						"The maximum spell level that can benefit from this spell increases by 2 for each spell slot level above 1."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Cleric",
+						"source": "XPHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "XPHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Elemental Resonance",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"level": 1,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"You channel elemental energy into a willing creature you touch, empowering its magical attacks. When you cast this spell, choose one of the following damage types: Acid, Cold, Fire, Lightning, or Thunder. For the duration, the next time the target deals damage with a spell of 3rd level or lower, including a Cantrip, it deals additional damage of the chosen type to each creature damaged by that spell. The additional damage equals half the damage dealt by the spell.",
+				{
+					"type": "entries",
+					"name": "Using a Higher-Level Spell Slot",
+					"entries": [
+						"The maximum spell level that can benefit from this spell increases by 2 for each spell slot level above 1."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Eldritch Resonance",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"level": 1,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"You channel eldritch energy into a willing creature you touch, empowering its magical attacks. When you cast this spell, choose one of the following damage types: Force, Psychic, or Necrotic. For the duration, the next time the target deals damage with a spell of 3rd level or lower, including a Cantrip, it deals additional damage of the chosen type to each creature damaged by that spell. The additional damage equals half the damage dealt by the spell.",
+				{
+					"type": "entries",
+					"name": "Using a Higher-Level Spell Slot",
+					"entries": [
+						"The maximum spell level that can benefit from this spell increases by 2 for each spell slot level above 1."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Warlock",
+						"source": "XPHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Primal Resonance",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"level": 1,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"You channel primal energy into a willing creature you touch, empowering its magical attacks. For the duration, the next time the target deals damage with a spell of 3rd level or lower, including a Cantrip, it deals additional Poison damage to each creature damaged by that spell. The additional Poison damage equals half the damage dealt by the spell.",
+				{
+					"type": "entries",
+					"name": "Using a Higher-Level Spell Slot",
+					"entries": [
+						"The maximum spell level that can benefit from this spell increases by 2 for each spell slot level above 1."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Druid",
+						"source": "XPHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "XPHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Water to Wine",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"level": 2,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "minute"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "water"
+			},
+			"duration": [
+				{
+					"type": "permanent"
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"You gather up to 1 barrel (60 gallons) of ordinary water and perform the gestures and words of this ritual. The water permanently transmutes into wine. The resulting wine is nonmagical and retains its normal properties.",
+				"After the transmutation, make a Spellcasting Ability Check to determine the quality and taste of the wine. The result determines its quality as shown in the table below.",
+				{
+					"type": "table",
+					"caption": "Wine Quality",
+					"colLabels": [
+						"Check Total",
+						"Quality"
+					],
+					"rows": [
+						[
+							"1 or lower",
+							"Undrinkable. The wine has a foul taste and an unbearable odor, making it nearly impossible to drink."
+						],
+						[
+							"2–9",
+							"Poor. The wine has a harsh, unpleasant taste and an unbalanced aroma."
+						],
+						[
+							"10–14",
+							"Common. The wine has a simple, ordinary taste and a mild aroma."
+						],
+						[
+							"15–19",
+							"Good. The wine has a pleasant, balanced taste and a smooth finish."
+						],
+						[
+							"20–24",
+							"Fine. The wine has a rich flavor, a refined aroma, and a satisfyingly smooth finish."
+						],
+						[
+							"25 or higher",
+							"Exceptional. The wine possesses an exquisite balance of flavor, with a rich and complex aroma, a remarkably smooth finish, and a lingering taste that reveals subtle layers of flavor with every sip. It is a wine worthy of the finest tables."
+						]
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Druid",
+						"source": "XPHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Fragrant Aura",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"level": 1,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					},
+					"concentration": false
+				}
+			],
+			"entries": [
+				"You surround a creature you touch with a magical fragrance of your choosing. You can create any scent you can imagine, combining floral, fruity, herbal, spicy, woody, or other aromatic notes. The fragrance moves with the target and can be adjusted from a faint, subtle aroma to a strong, noticeable scent.",
+				"After casting this spell, make a Spellcasting Ability Check to determine the quality of the fragrance. The result determines its quality and its effect on the target's ability to persuade others, as shown in the Fragrance Quality table.",
+				{
+					"type": "table",
+					"caption": "Fragrance Quality",
+					"colLabels": [
+						"Check Total",
+						"Quality",
+						"Effect"
+					],
+					"rows": [
+						[
+							"1 or lower",
+							"Unpleasant. The fragrance is overwhelmingly pungent, with an unpleasant mixture of scents that makes those nearby uncomfortable.",
+							"The target has Disadvantage on Charisma (Persuasion) checks."
+						],
+						[
+							"2–9",
+							"Poor. The fragrance is faint and poorly balanced, with sharp or unpleasant notes that make little impression.",
+							"No additional effect."
+						],
+						[
+							"10–14",
+							"Common. The fragrance is simple and pleasant, carrying a familiar scent that adds a subtle touch of charm.",
+							"The target has Advantage on Charisma (Persuasion) checks."
+						],
+						[
+							"15–19",
+							"Good. The fragrance is smooth and well-balanced, with pleasant layers of scent that create a favorable impression.",
+							"The target has Advantage on Charisma (Persuasion) checks and adds half its Proficiency Bonus (rounded down) to the roll."
+						],
+						[
+							"20–24",
+							"Fine. The fragrance is refined and captivating, blending elegant notes into a sophisticated aroma that lingers pleasantly in the air.",
+							"The target has Advantage on Charisma (Persuasion) checks and adds its Proficiency Bonus to the roll."
+						],
+						[
+							"25 or higher",
+							"Exceptional. The fragrance is exquisite and remarkably harmonious, unfolding through delicate layers of scent with an enchanting, lingering aroma that leaves a truly memorable impression.",
+							"The target has Advantage on Charisma (Persuasion) checks and adds twice its Proficiency Bonus to the roll."
+						]
+					]
+				},
+				"The fragrance is nonmagical once created and doesn't compel or alter the thoughts or feelings of other creatures."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Druid",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Bewitching Powder",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"level": 3,
+			"school": "E",
+			"time": [
+				{
+					"number": 1,
+					"unit": "minute"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 24
+					},
+					"concentration": false
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"You conjure a small quantity of fine, odorless white powder, approximately the size of a match head. The powder is sufficient to be mixed into one glass of water, wine, or another beverage. Once dissolved, it leaves no noticeable color, taste, or odor. The powder retains its magical properties for 24 hours.",
+				"When you cast this spell, choose one of the following effects. A creature that consumes the powder must make the saving throw associated with the chosen effect against your Spell Save DC. On a failed save, the creature suffers the chosen effect for 8 hours.",
+				{
+					"type": "entries",
+					"name": "Sleeping Draught",
+					"entries": [
+						"A creature that consumes the powder must succeed on a Constitution saving throw against your Spell Save DC or gain the Unconscious condition."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Paralyzing Draught",
+					"entries": [
+						"A creature that consumes the powder must succeed on a Constitution saving throw against your Spell Save DC or gain the Paralyzed condition."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Charming Draught",
+					"entries": [
+						"A creature that consumes the powder must succeed on a Wisdom saving throw against your Spell Save DC or gain the Charmed condition."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Artificer",
+						"source": "TCE"
+					},
+					{
+						"name": "Ranger",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "XPHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Eternal Bloom",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"level": 0,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "permanent"
+				}
+			],
+			"entries": [
+				"You create a real flower of your choosing in your hand or at a point you touch. The flower is nonmagical and has the natural appearance, fragrance, and properties of its chosen type. The flower remains fresh and beautiful indefinitely, never wilting or decaying.",
+				"Alternatively, you can touch an existing flower to restore it to full freshness and beauty, causing it to remain fresh and never wilt or decay.",
+				{
+					"type": "entries",
+					"name": "Cantrip Upgrade",
+					"entries": [
+						"When you reach level 5, you can create or affect flowers in quantities sufficient to form a bouquet. At level 11, you can create or affect a flower bed. At level 17, you can create or affect a field of flowers."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Druid",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Aesthetic Flourish",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"level": 0,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"You create one of the following magical effects within the spell's range:",
+				{
+					"type": "entries",
+					"name": "Personal Theme",
+					"entries": [
+						"Soft instrumental music plays around you. You choose the musical style, instruments, rhythm, and melody. The music follows you as you move and can be heard by creatures nearby."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Illusory Spark",
+					"entries": [
+						"You create beautiful, shimmering sparks that dance and glitter around you. You choose their colors, patterns, and movements. These sparks are harmless and produce no heat or damage."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Royal Attire",
+					"entries": [
+						"You instantly clean and refresh your clothing, removing dirt, stains, and unpleasant odors. Your clothes become fragrant and regain the softness and luxurious feel of fine, newly made fabric."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Culinary Arts",
+					"entries": [
+						"You chill, warm, or flavor up to 1 cubic foot of nonliving material for 1 hour. You can also enhance the appearance of food with beautiful colors and decorative details, and create an enticing aroma that makes the food look and smell delicious."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Artistic Creation",
+					"entries": [
+						"You create artistic details on objects and surfaces. You can create intricate patterns and designs on fabric, paint pictures using colors of your choice, or engrave words, symbols, and messages onto surfaces."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Item Creation",
+					"entries": [
+						"Drawing upon your imagination, you create matter to produce a simple implement you need. You create one nonmagical item of your choice that you can hold in one hand and that weighs less than 10 pounds.",
+						"If the item is more than 10 feet away from you at the end of your turn, the spell ends and the item disappears."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Cantrip Upgrade",
+					"entries": [
+						"When you reach level 5, the spell's range increases to 30 feet, and you can affect up to two targets with each casting.",
+						"When you reach level 11, the spell's range increases to 60 feet, and you can affect up to three targets with each casting.",
+						"When you reach level 17, the spell's range increases to 120 feet, and you can affect up to four targets with each casting."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Artificer",
+						"source": "TCE"
+					},
+					{
+						"name": "Bard",
+						"source": "XPHB"
+					},
+					{
+						"name": "Sorcerer",
 						"source": "XPHB"
 					},
 					{
@@ -5425,9 +6103,9 @@
 					"type": "entries",
 					"name": "Runic Core",
 					"entries": [
-						"You can have a number of runes inscribed on your body equal to 1 + your Proficiency Bonus. Each rune occupies 1 Runic Capacity, and you can't have more than one copy of the same rune inscribed at a time.",
-						"For the purpose of determining the effects and scaling of runes inscribed on your body, your character level is treated as 1 levels higher than your actual character level.",
-						"Any rune currently active through equipment you own is also considered part of your body for the purpose of activating Bind-Rune combinations."
+						"You can have a number of {@filter Runes|feats|category=R} inscribed on your body equal to 1 + your Proficiency Bonus. Each {@filter Runes|feats|category=R} occupies 1 Runic Capacity, and you can't have more than one copy of the same rune inscribed at a time.",
+						"For the purpose of determining the effects and scaling of {@filter Runes|feats|category=R} inscribed on your body, your character level is treated as 1 levels higher than your actual character level.",
+						"Any {@filter Runes|feats|category=R} currently active through equipment you own is also considered part of your body for the purpose of activating {@filter Bind-Rune|feats|category=BR} combinations."
 					]
 				}
 			],
@@ -5700,13 +6378,431 @@
 				"Aura Blade|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|7",
 				"Aura Perception|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|7",
 				"Aura Mantle|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|10",
-				"Aura Pressure|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|15",
+				"Aura Suppression|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|10",
 				"Aura Edge|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|15",
+				"Aura Pressure|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|15",
 				"Aura Master|Fighter|PHB|Aura Core|TalesOfAncientRealmsAndMythos|17"
+			]
+		},
+		{
+			"name": "Harbinger of the Infernal",
+			"shortName": "Harbinger of the Infernal",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Warlock",
+			"classSource": "PHB",
+			"subclassFeatures": [
+				"The Harbinger of the Infernal|Warlock|PHB|Harbinger of the Infernal|TalesOfAncientRealmsAndMythos|3",
+				"Call of the Demon|Warlock|PHB|Harbinger of the Infernal|TalesOfAncientRealmsAndMythos|3",
+				"Deadly Sin|Warlock|PHB|Harbinger of the Infernal|TalesOfAncientRealmsAndMythos|3",
+				"Call of the Greater Demon|Warlock|PHB|Harbinger of the Infernal|TalesOfAncientRealmsAndMythos|6",
+				"Call of the Arch Demon|Warlock|PHB|Harbinger of the Infernal|TalesOfAncientRealmsAndMythos|10",
+				"Call of the Demon Lord|Warlock|PHB|Harbinger of the Infernal|TalesOfAncientRealmsAndMythos|14"
+			]
+		},
+		{
+			"name": "Circle of the Ancient Forge",
+			"shortName": "Ancient Forge",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Druid",
+			"classSource": "PHB",
+			"subclassFeatures": [
+				"The Circle of the Ancient Forge|Druid|PHB|Ancient Forge|TalesOfAncientRealmsAndMythos|3",
+				"Ancient Construct|Druid|PHB|Ancient Forge|TalesOfAncientRealmsAndMythos|3",
+				"Circle of the Ancient Forge Spells|Druid|PHB|Ancient Forge|TalesOfAncientRealmsAndMythos|3",
+				"Modular Genesis|Druid|PHB|Ancient Forge|TalesOfAncientRealmsAndMythos|6",
+				"Supreme Construct|Druid|PHB|Ancient Forge|TalesOfAncientRealmsAndMythos|10",
+				"Perfected Creation|Druid|PHB|Ancient Forge|TalesOfAncientRealmsAndMythos|14"
+			]
+		},
+		{
+			"name": "Saint Domain",
+			"shortName": "Saint",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassFeatures": [
+				"Saint Domain|Cleric|PHB|Saint|TalesOfAncientRealmsAndMythos|3",
+				"The Chosen of the Goddess|Cleric|PHB|Saint|TalesOfAncientRealmsAndMythos|3",
+				"Saint Domain Spells|Cleric|PHB|Saint|TalesOfAncientRealmsAndMythos|3",
+				"Channel Divinity: Judgment Blade|Cleric|PHB|Saint|TalesOfAncientRealmsAndMythos|3",
+				"Goddess's Grace|Cleric|PHB|Saint|TalesOfAncientRealmsAndMythos|6",
+				"Goddess's Embrace|Cleric|PHB|Saint|TalesOfAncientRealmsAndMythos|17"
 			]
 		}
 	],
 	"subclassFeature": [
+		{
+			"name": "Saint Domain",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassShortName": "Saint",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 3,
+			"entries": [
+				"You have been chosen by the Goddess as her beloved representative in the mortal world. Through her divine love and grace, you become a Saint, entrusted with a fragment of her divine authority to guide, protect, and bless others."
+			]
+		},
+		{
+			"name": "The Chosen of the Goddess",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassShortName": "Saint",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 3,
+			"header": 1,
+			"entries": [
+				"You have been chosen by the Goddess as her beloved representative in the mortal world. Her divine love and grace grant you access to the magical knowledge of all classes, allowing you to learn and prepare Cantrips and spells from any class's spell list.",
+				{
+					"type": "entries",
+					"name": "Divine Revelation",
+					"entries": [
+						"You can learn and prepare Cantrips and spells from the spell lists of all classes, including spells that aren't normally available to Clerics.",
+						"You prepare spells from these spell lists following the normal rules and limits for preparing Cleric spells. This feature doesn't increase the number of spells you can prepare."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Divine Weapon",
+					"entries": [
+						"You gain {@feat Faith Imbuement|TalesOfAncientRealmsAndMythos} and one additional {@filter Fighting Style|feats|category=fs}.",
+						"You gain the {@optfeature Gift From Heaven|TalesOfAncientRealmsAndMythos} Eldritch Invocation."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Divine Rebirth",
+					"entries": [
+						"The Goddess's divine protection refuses to let death claim you easily. If your Hit Points are reduced to 0 or you are killed while your body remains, you can make one additional Death Saving Throw at the start of each of your turns.",
+						"If this additional Death Saving Throw succeeds, you immediately regain consciousness and return to life with 1 Hit Point. Any missing or damaged body parts are restored as part of this revival.",
+						"If this additional Death Saving Throw fails, it counts as one failed Death Saving Throw. You continue making Death Saving Throws normally at the end of your turns."
+					]
+				}
+			]
+		},
+		{
+			"name": "Saint Domain Spells",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassShortName": "Saint",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 3,
+			"entries": [
+				"Your divine selection grants you access to certain spells. At the Cleric levels listed in the Saint Domain Spells table, you always have the listed spells prepared.",
+				{
+					"type": "table",
+					"caption": "Saint Domain Spells",
+					"colLabels": [
+						"Cleric Level",
+						"Spells"
+					],
+					"rows": [
+						[
+							"3",
+							"{@spell Bless}, {@spell Cure Wounds}, {@spell Prayer of Healing}, {@spell Lesser Restoration}"
+						],
+						[
+							"5",
+							"{@spell Remove Curse}, {@spell Revivify}"
+						],
+						[
+							"7",
+							"{@spell Aura of Purity}, {@spell Death Ward}"
+						],
+						[
+							"9",
+							"{@spell Greater Restoration}, {@spell Mass Cure Wounds}"
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Channel Divinity: Judgment Blade",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassShortName": "Saint",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 3,
+			"entries": [
+				"As soon as you roll Initiative, or as a Bonus Action, you can expend a use of your Channel Divinity to unleash the Goddess's divine power, surrounding yourself with its radiance for 1 minute. While Judgment Blade is active, you gain the following benefits:",
+				{
+					"type": "list",
+					"items": [
+						"You have Advantage on attack rolls.",
+						"You gain a bonus to AC equal to one-third of your Cleric level (rounded down).",
+						"You gain a bonus to attack rolls equal to one-third of your Cleric level (rounded down).",
+						"You gain a bonus to damage rolls equal to one-third of your Cleric level (rounded down).",
+						"You gain a bonus to saving throws equal to one-third of your Cleric level (rounded down).",
+						"You gain a bonus to Initiative rolls equal to one-third of your Cleric level (rounded down).",
+						"Your Speed increases by 10 feet for every 3 Cleric levels you have.",
+						"Whenever you hit a creature with a weapon, the attack deals extra Radiant damage equal to 1d12 for every 3 Cleric levels you have.",
+						"Whenever you take the {@action Attack|XPHB} action on your turn, you can make one additional attack for every 3 Cleric levels you have.",
+						"Whenever you take damage, reduce the damage by an amount equal to your Proficiency Bonus plus one-third of your Cleric level (rounded down). Apply this reduction after calculating Resistance and any other damage reductions.",
+						"At the start of each of your turns, you regain Hit Points equal to your Proficiency Bonus multiplied by one-third of your Cleric level (rounded down)."
+					]
+				},
+				"If your Hit Points are reduced to 0, Judgment Blade immediately ends."
+			]
+		},
+		{
+			"name": "Goddess's Grace",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassShortName": "Saint",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 6,
+			"entries": [
+				"The Goddess bestows upon you her divine grace, granting you the blessings of all seven {@filter Grace Feats|feats|category=Grace}. You ignore the prerequisite \"You can't have another Sin or Grace Feat\" when gaining these feats.",
+				"Your Grace Feats function as though your character level were 2 levels higher when determining their effects.",
+				"The Goddess's grace enhances your presence and influence over others. Whenever you make a Charisma check or a Charisma (Persuasion) check, you can add your Wisdom modifier to the roll."
+			]
+		},
+		{
+			"name": "Goddess's Embrace",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassShortName": "Saint",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 17,
+			"entries": [
+				"You can open a dimensional gateway connecting the Material Plane to the Goddess's divine realm, allowing her divine domain to overlap with the world. Through this connection, you can implore the Goddess to intervene on your behalf and manifest her divine power to its fullest extent. Describe the assistance you seek, and the Goddess intervenes. The DM chooses the nature of the intervention.",
+				"Once the Goddess has granted her intervention, she entrusts you with one request of her own. This request may be a trial, a plea for assistance, or another task of her choosing. You can't use this feature again until you have fulfilled her request."
+			]
+		},
+		{
+			"name": "The Circle of the Ancient Forge",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Druid",
+			"classSource": "PHB",
+			"subclassShortName": "Ancient Forge",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 3,
+			"entries": [
+				"The Circle of the Ancient Forge preserves the secrets of an ancient art that blurs the boundary between nature and artifice. Its Druids have learned to reshape their natural forms into living constructs, drawing upon forgotten techniques to create bodies of metal, stone, and other materials. Through this ancient power, they transcend the limitations of ordinary living creatures, becoming creations that can be reshaped, divided, and perfected."
+			]
+		},
+		{
+			"name": "Ancient Construct",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Druid",
+			"classSource": "PHB",
+			"subclassShortName": "Ancient Forge",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 3,
+			"entries": [
+				"Your creature type becomes Construct instead of your normal creature type.",
+				"When you use your Wild Shape, you can transform into a Beast or Construct.",
+				"If you transform into a Beast, you use its stat block as normal, but its creature type becomes Construct instead of Beast. If you transform into a Construct, you use its stat block as normal.",
+				"The creature you transform into must have a Challenge Rating equal to or lower than your Druid level.",
+				"While transformed, you retain the benefits of your class features, subclass features, feats, Fighting Styles, Runes, and other ongoing magical effects, unless a feature or effect specifies otherwise.",
+				"Despite being a Construct, you can regain Hit Points from spells and other magical effects that restore Hit Points, as normal.",
+				"You learn the {@spell Mending} cantrip. This cantrip doesn't count against the number of cantrips you know. When you cast Mending on yourself while transformed, you regain 1 Hit Point."
+			]
+		},
+		{
+			"name": "Circle of the Ancient Forge Spells",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Druid",
+			"classSource": "PHB",
+			"subclassShortName": "Ancient Forge",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 3,
+			"entries": [
+				"Your connection to the ancient art of creation grants you access to certain spells. At the Druid levels listed in the Circle of the Ancient Forge Spells table, you always have the listed spells prepared.",
+				{
+					"type": "table",
+					"caption": "Circle of the Ancient Forge Spells",
+					"colLabels": [
+						"Druid Level",
+						"Prepared Spells"
+					],
+					"rows": [
+						[
+							"3",
+							"{@spell Earth Tremor|XGE}, {@spell Identify}, {@spell Heat Metal}, {@spell Magic Weapon}"
+						],
+						[
+							"5",
+							"{@spell Elemental Weapon}, {@spell Meld into Stone}"
+						],
+						[
+							"7",
+							"{@spell Fabricate}, {@spell Summon Construct|XPHB}"
+						],
+						[
+							"9",
+							"{@spell Animate Objects}, {@spell Transmute Rock|XGE}"
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Modular Genesis",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Druid",
+			"classSource": "PHB",
+			"subclassShortName": "Ancient Forge",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 6,
+			"entries": [
+				"When you use your Ancient Construct feature, you can divide your transformed body into multiple separate creatures.",
+				"Each creature uses a Beast or Construct stat block that you can choose using your Ancient Construct feature. The combined Challenge Ratings of all creatures created this way can't exceed the maximum Challenge Rating allowed by your Ancient Construct feature."
+			]
+		},
+		{
+			"name": "Supreme Construct",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Druid",
+			"classSource": "PHB",
+			"subclassShortName": "Ancient Forge",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 10,
+			"entries": [
+				"The maximum Challenge Rating of a creature you can transform into using your Ancient Construct feature increases by an amount equal to your Wisdom modifier."
+			]
+		},
+		{
+			"name": "Perfected Creation",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Druid",
+			"classSource": "PHB",
+			"subclassShortName": "Ancient Forge",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 14,
+			"entries": [
+				"You can modify the stat block of the creature you transform into using your Ancient Construct feature by incorporating abilities and attributes from your Known Forms.",
+				"You can replace existing attributes in your current stat block with attributes from your Known Forms, or add new abilities from your Known Forms. The total number of modifications you can make across both categories can't exceed your Wisdom modifier.",
+				{
+					"type": "entries",
+					"entries": [
+						{
+							"name": "Replace",
+							"type": "list",
+							"items": [
+								"Size",
+								"AC",
+								"HP",
+								"Speed",
+								"STR (Score, Modifier, Saving Throw)",
+								"DEX (Score, Modifier, Saving Throw)",
+								"CON (Score, Modifier, Saving Throw)",
+								"INT (Score, Modifier, Saving Throw)",
+								"WIS (Score, Modifier, Saving Throw)",
+								"CHA (Score, Modifier, Saving Throw)"
+							]
+						},
+						{
+							"name": "Add",
+							"type": "list",
+							"items": [
+								"Traits",
+								"Resistances",
+								"Immunities",
+								"Senses",
+								"Skills",
+								"Actions",
+								"Bonus Actions",
+								"Reactions",
+								"Legendary Actions",
+								"Mythic Actions",
+								"Lair Actions"
+							]
+						}
+					]
+				},
+				"Multiattack works normally with any Actions added or replaced using this feature, regardless of their names, provided they can be used as part of the Multiattack."
+			]
+		},
+		{
+			"name": "The Harbinger of the Infernal",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Warlock",
+			"classSource": "PHB",
+			"subclassShortName": "Harbinger of the Infernal",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 3,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Become the Gateway to the Lower Planes",
+					"entries": [
+						"Your pact has transformed you into a living gateway to the Lower Planes, the realms of perdition. Your very existence serves as a bridge between the Material Plane and the infernal realms beyond. Through you, Fiends of all kinds can cross the boundaries between worlds and enter the Material Plane. Whether your power originates from a demon lord, an archdevil, an ancient yugoloth, or the Lower Planes themselves, you have become a harbinger of their arrival. Wherever you go, the denizens of the Lower Planes may answer your call."
+					]
+				}
+			]
+		},
+		{
+			"name": "Call of the Demon",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Warlock",
+			"classSource": "PHB",
+			"subclassShortName": "Harbinger of the Infernal",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 3,
+			"entries": [
+				"You can expend one Warlock Spell Slot to summon a Fiend of your choice with a Challenge Rating equal to or lower than the level of the expended spell slot.",
+				"You can summon only one Fiend at a time, and you can use this feature once per Short or Long Rest.",
+				"When you summon a Fiend, you can give it one command consisting of no more than three words. The Fiend will pursue that command to the best of its ability for up to 1 minute.",
+				"If the Fiend completes its command before the duration ends, you can choose to either send it back to its home plane or allow it to remain until the end of the duration. If it remains, it acts according to its own will and is no longer bound by your command.",
+				"The Fiend is returned to its home plane when the duration ends."
+			]
+		},
+		{
+			"name": "Deadly Sin",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Warlock",
+			"classSource": "PHB",
+			"subclassShortName": "Harbinger of the Infernal",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 3,
+			"entries": [
+				"Choose one {@filter Sin|feats|category=Sin}. You gain the chosen feat.",
+				"Whenever you summon a Fiend using your Call of the Demon feature or its improvements, that Fiend gains all {@filter Sin|feats|category=Sin} feats you have."
+			]
+		},
+		{
+			"name": "Call of the Greater Demon",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Warlock",
+			"classSource": "PHB",
+			"subclassShortName": "Harbinger of the Infernal",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 6,
+			"entries": [
+				"The maximum Challenge Rating of a Fiend you summon using your Call of the Demon feature is now twice the level of the expended Warlock Spell Slot."
+			]
+		},
+		{
+			"name": "Call of the Arch Demon",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Warlock",
+			"classSource": "PHB",
+			"subclassShortName": "Harbinger of the Infernal",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 10,
+			"entries": [
+				"The maximum Challenge Rating of a Fiend you summon using your Call of the Demon feature increases by an amount equal to your Charisma modifier."
+			]
+		},
+		{
+			"name": "Call of the Demon Lord",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Warlock",
+			"classSource": "PHB",
+			"subclassShortName": "Harbinger of the Infernal",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 14,
+			"entries": [
+				"You can expend a use of your Mystic Arcanum feature instead of a Warlock Spell Slot when using your Call of the Demon feature. When you do so, use the level of the Mystic Arcanum in place of the level of the expended spell slot when determining the maximum Challenge Rating of the summoned Fiend."
+			]
+		},
 		{
 			"name": "Aura Core",
 			"source": "TalesOfAncientRealmsAndMythos",
@@ -5729,7 +6825,7 @@
 			"subclassSource": "TalesOfAncientRealmsAndMythos",
 			"level": 3,
 			"entries": [
-				"Your Aura Ring represents the growth and development of your Aura. As you gain character levels, your Aura Ring evolves, increasing your Aura Ring you have according to the following progression:",
+				"Your Aura Ring represents the growth and development of your Aura. As you gain character levels, your Aura Ring evolves, increasing the number of Aura Rings you have according to the following progression:",
 				{
 					"type": "table",
 					"caption": "Aura Ring Progression",
@@ -5775,7 +6871,9 @@
 							"9th Ring"
 						]
 					]
-				}
+				},
+				"You gain the {@feat Aura Imbuement|TalesOfAncientRealmsAndMythos} Fighting Style feat. The bonus damage granted by Aura Imbuement applies even when you use Strength or Dexterity instead of Charisma for the attack and damage rolls.",
+				"You gain a bonus to Strength and Dexterity checks equal to the number of Aura Ring you have."
 			]
 		},
 		{
@@ -5795,13 +6893,13 @@
 						{
 							"type": "list",
 							"items": [
-								"You gain a bonus to AC equal to your Aura Ring you have.",
-								"You gain a bonus to attack rolls equal to your Aura Ring you have.",
-								"You gain a bonus to damage rolls equal to your Aura Ring you have.",
-								"You gain a bonus to saving throws equal to your Aura Ring you have.",
-								"You gain a bonus to Initiative rolls equal to your Aura Ring you have.",
+								"You gain a bonus to AC equal to the number of Aura Ring you have.",
+								"You gain a bonus to attack rolls equal to the number of Aura Ring you have.",
+								"You gain a bonus to damage rolls equal to the number of Aura Ring you have.",
+								"You gain a bonus to saving throws equal to the number of Aura Ring you have.",
+								"You gain a bonus to Initiative rolls equal to the number of Aura Ring you have.",
 								"Your Speed increases by 10 feet for each Aura Ring you have.",
-								"At the start of each of your turns, you regain Hit Points equal to your Proficiency Bonus multiplied by your Aura Ring count."
+								"At the start of each of your turns, you regain Hit Points equal to your Proficiency Bonus multiplied by the number of Aura Ring you have."
 							]
 						},
 						"If your Hit Points are reduced to 0, Aura Unleash immediately ends.",
@@ -5825,7 +6923,7 @@
 					"type": "list",
 					"items": [
 						"You have Advantage on attack rolls.",
-						"Whenever you hit a creature with the weapon, the attack deals extra damage equal to 1d12 for each Aura Ring you have."
+						"Whenever you hit a creature with the weapon, the attack deals extra Force damage equal to 1d12 for each Aura Ring you have."
 					]
 				}
 			]
@@ -5839,13 +6937,13 @@
 			"subclassSource": "TalesOfAncientRealmsAndMythos",
 			"level": 7,
 			"entries": [
-				"You have awakened your ability to perceive the Aura of living creatures, allowing you to sense their presence and discern their strength.",
+				"Your ability to perceive the Aura of living creatures is always active, allowing you to sense their presence and discern their strength.",
 				{
 					"type": "list",
 					"items": [
-						"You can detect the presence of living creatures within 60 feet of yourself, even if they are Hidden or Invisible, provided they aren't behind Total Cover.",
+						"You can detect the presence of living creatures within 30 feet plus 10 feet for each Aura Ring you have, even if they are Hidden or Invisible, provided they aren't behind Total Cover.",
 						"When you sense a creature's Aura, you can determine its Challenge Rating (CR) or character level, if it has one.",
-						"You gain a bonus to Wisdom (Perception) checks equal to your Aura Ring you have."
+						"You gain a bonus to Wisdom (Perception) checks equal to the number of Aura Rings you have."
 					]
 				}
 			]
@@ -5863,13 +6961,25 @@
 				{
 					"type": "list",
 					"items": [
-						"You can make one additional attack whenever you take the {@action Attack|XPHB} action on your turn.",
+						"You can make one additional attack for every 3 Aura Rings you have whenever you take the {@action Attack|XPHB} action on your turn.",
 						"Your Strength, Dexterity, Constitution, and Charisma scores each increase by an amount equal to your Aura Ring count. This increase can exceed the normal maximum of 20, with no maximum.",
 						"You have Advantage on Strength, Dexterity, Constitution, and Charisma saving throws.",
-						"You can suppress your Aura, preventing creatures from sensing your presence through Aura-based detection. You are Invisible to Aura Perception and similar abilities that detect or perceive Aura.",
 						"Whenever you take damage, reduce the damage by an amount equal to your Proficiency Bonus plus your Aura Ring count. Apply this reduction after calculating Resistance and any other damage reductions."
 					]
 				}
+			]
+		},
+		{
+			"name": "Aura Suppression",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Fighter",
+			"classSource": "PHB",
+			"subclassShortName": "Aura Core",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 10,
+			"entries": [
+				"You can suppress your Aura, preventing creatures from sensing your presence through Aura-based detection. You are Invisible to Aura Perception and similar abilities that detect or perceive Aura.",
+				"You gain a bonus to Dexterity (Stealth) checks equal to the number of Aura Ring you have."
 			]
 		},
 		{
@@ -5880,8 +6990,19 @@
 			"subclassShortName": "Aura Core",
 			"subclassSource": "TalesOfAncientRealmsAndMythos",
 			"level": 15,
-			"entries": [	
-				"Your Aura exerts an overwhelming pressure on nearby enemies. While Aura Unleash is active, any enemy that starts its turn within 5 feet for each Aura Ring you have must succeed on a Wisdom saving throw (DC = 8 + your Proficiency Bonus + your Charisma modifier + your Aura Ring count) or have Disadvantage on attack rolls until the end of that turn."
+			"entries": [
+				"Your Aura exerts an overwhelming pressure on nearby enemies. You gain a bonus to Charisma (Intimidation) checks equal to the number of Aura Ring you have.",
+				"While Aura Unleash is active, any enemy that starts its turn within 5 feet for each Aura Ring you have must succeed on a Wisdom saving throw (DC = 8 + your Proficiency Bonus + your Charisma modifier + the number of Aura Ring you have) or suffer the following effects:",
+				{
+					"type": "list",
+					"items": [
+						"The creature is {@condition Frightened} of you. At the end of its turn, it can repeat the saving throw, ending this condition on itself on a success. Once a creature succeeds on this saving throw, it is immune to this effect for 24 hours.",
+						"The creature has Disadvantage on attack rolls.",
+						"The creature's Speed is halved.",
+						"The creature can't take Reactions."
+					]
+				},
+				"These effects last until the start of the creature's next turn."
 			]
 		},
 		{
@@ -5893,15 +7014,37 @@
 			"subclassSource": "TalesOfAncientRealmsAndMythos",
 			"level": 15,
 			"entries": [
-				"You can release your Aura as a devastating wave of cutting energy, shaping it into one of the following forms:",
+				"You can release your Aura through your attacks, transforming your normal attacks into sweeping waves of Aura that strike multiple creatures. While Aura Unleash is active, whenever you make an attack, you can choose to transform it into one of the following forms:",
 				{
 					"type": "list",
 					"items": [
-						"Line. A line that is 5 feet wide and 10 feet long for each Aura Ring you have.",
-						"Cone. A cone whose size is 5 feet for each Aura Ring you have."
+						{
+							"type": "item",
+							"name": "Line.",
+							"entry": "The attack affects a line that is 5 feet wide and 10 feet long for each Aura Ring you have."
+						},
+						{
+							"type": "item",
+							"name": "Cone.",
+							"entry": "The attack affects a cone whose length is 5 feet for each Aura Ring you have."
+						}
 					]
 				},
-				"Each enemy in the area whose AC is lower than your attack roll takes damage."
+				"Make one attack roll and compare the result against the AC of each creature in the affected area. Each creature whose AC is equal to or lower than the attack roll is hit and takes the attack's normal damage."
+			]
+		},
+		{
+			"name": "Aura Master",
+			"source": "TalesOfAncientRealmsAndMythos",
+			"className": "Fighter",
+			"classSource": "PHB",
+			"subclassShortName": "Aura Core",
+			"subclassSource": "TalesOfAncientRealmsAndMythos",
+			"level": 17,
+			"entries": [
+				"You have reached the pinnacle of Aura mastery, transcending the limits of your Aura Rings.",
+				"Aura Unleash is permanently active on you. Its benefits are always active without requiring you to activate it, and it no longer has a duration or expends any uses.",
+				"While Aura Unleash is active, you gain one additional action on each of your turns."
 			]
 		},
 		{
@@ -6295,7 +7438,12 @@
 						{
 							"type": "item",
 							"name": "Feat:",
-							"entry": "Choose any Origin {@variantrule Feats|PHB}."
+							"entry": "Choose one {@filter Origin feat|feats|category=o}. You gain the chosen feat."
+						},
+						{
+							"type": "item",
+							"name": "Fighting Style:",
+							"entry": "Choose one {@filter Fighting Style|feats|category=fs} of your choice. You gain that Fighting Style."
 						},
 						{
 							"type": "item",
@@ -6399,13 +7547,13 @@
 						},
 						{
 							"type": "item",
-							"name": "Feat:",
-							"entry": "Choose any Grace {@variantrule Feats|PHB}."
+							"name": "Grace Feat:",
+							"entry": "Choose one {@filter Grace|feats|category=Grace}. You gain the chosen feat."
 						},
 						{
 							"type": "item",
 							"name": "Skill Proficiencies:",
-							"entry": "{@skill Arcana} and {@skill Religion}."
+							"entry": "You have Proficiencies on {@skill Arcana} and {@skill Religion}."
 						},
 						{
 							"type": "item",
@@ -6415,7 +7563,7 @@
 						{
 							"type": "item",
 							"name": "Equipment:",
-							"entry": "50 gp."
+							"entry": "100 gp."
 						}
 					]
 				}
@@ -6504,13 +7652,13 @@
 						},
 						{
 							"type": "item",
-							"name": "Feat:",
-							"entry": "Choose any Sin {@variantrule Feats|PHB}."
+							"name": "Sin Feat:",
+							"entry": "Choose one {@filter Sin|feats|category=Sin}. You gain the chosen feat."
 						},
 						{
 							"type": "item",
 							"name": "Skill Proficiencies:",
-							"entry": "{@skill Arcana} and {@skill History}."
+							"entry": "You have Proficiencies on {@skill Arcana} and {@skill History}."
 						},
 						{
 							"type": "item",
@@ -6520,7 +7668,7 @@
 						{
 							"type": "item",
 							"name": "Equipment:",
-							"entry": "50 gp."
+							"entry": "100 gp."
 						}
 					]
 				}
@@ -6639,7 +7787,7 @@
 						{
 							"type": "item",
 							"name": "Runic Imbuement",
-							"entry": "Once per Shot Rest or Long Rest, you can imbue one piece of equipment with the power of one rune you know. The chosen rune is stored within the equipment and can be activated by its wielder. Once activated, the rune's effect lasts for 1 minute or until its effect has been fully resolved, whichever comes first. The imbued rune does not count against your Runic Capacity."
+							"entry": "Once per Shot Rest or Long Rest, you can imbue one piece of equipment with the power of one {@filter Runes|feats|category=R} you know. The chosen {@filter Runes|feats|category=R} is stored within the equipment and can be activated by its wielder. Once activated, the {@filter Runes|feats|category=R} effect lasts for 1 minute or until its effect has been fully resolved, whichever comes first. The imbued rune does not count against your Runic Capacity."
 						},
 						{
 							"type": "item",
